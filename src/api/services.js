@@ -31,7 +31,9 @@ export const resumeApi = {
   list: () => apiClient.get('/resume'),
   get: (id) => apiClient.get(`/resume/${id}`),
   update: (id, payload) => apiClient.put(`/resume/${id}`, payload),
-  remove: (id) => apiClient.delete(`/resume/${id}`)
+  remove: (id) => apiClient.delete(`/resume/${id}`),
+  getAts: (id) => apiClient.get(`/resume/${id}/ats`),
+  analyzeAts: (payload) => apiClient.post('/resume/analyze-ats', payload)
 };
 
 export const companyApi = {
